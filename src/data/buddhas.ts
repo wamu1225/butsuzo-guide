@@ -47,7 +47,7 @@ export const representativeBuddhas: RepresentativeBuddha[] = [
     heldObjectId: 'yakko',
     keyFeature: '左手に薬壺（やっこ）を持つ',
     description:
-      '病や苦しみを癒す如来。左手に薬の入った壺（薬壺）を持つ姿で表されることが多く、他の如来との見分けの決定打になります。',
+      '病や苦しみを癒す如来。左手に薬の入った壺（薬壺）を持つ姿で表されることが多く、他の如来との見分けの決定打になります。奈良の薬師寺金堂の像のように、薬壺を持たない古い像もあります。',
   },
   {
     id: 'dainichi',
