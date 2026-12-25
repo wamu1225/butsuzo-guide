@@ -103,7 +103,7 @@
   margin-bottom: 20px;
 }
 .identify-flow__steps span.is-active { color: var(--vermillion-deep); font-weight: 700; }
-.identify-flow__sep { color: var(--line); }
+.identify-flow__sep { color: #766f5d; } /* 12-25 監督：1.51→4.67 */
 
 .identify-flow__question {
   font-size: 1.08rem;
@@ -332,7 +332,7 @@
 }
 .statue-card__name { font-size: 1rem; margin: 0 0 2px; }
 .statue-card__temple { font-size: 0.86rem; color: var(--ink-soft); margin: 0 0 4px; }
-.statue-card__meta { font-size: 0.8rem; color: var(--gold); margin: 0 0 8px; }
+.statue-card__meta { font-size: 0.8rem; color: #8b6b30; margin: 0 0 8px; }
 .statue-card__note { font-size: 0.88rem; color: var(--ink); margin: 0; }
 
 /* ── 読みもの一覧・記事 ── */
